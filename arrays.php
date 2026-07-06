@@ -12,6 +12,7 @@
                     <th>Age</th>
                 </tr>
                 <?php 
+                include 'dbconnect.php';
                 foreach($age as $name => $age){
                     echo "<tr>
                         <td>$name</td>

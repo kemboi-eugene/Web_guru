@@ -25,4 +25,11 @@ AddTwoNumbers(50, 60);
     require() - includes and evaluates the specified file. If the file is not found, it will produce a fatal error and stop the script.
     require_once() - includes and evaluates the specified file during the execution of the script.*/
     
-//2.php-mysql database functions
+/*2.php-mysql database functions
+    mysqli_connect() - opens a new connection to the MySQL server
+    mysqli_query() - performs a query against the database
+    mysqli_fetch_array() - fetches a result row as an associative array, a numeric array, or both
+    mysqli_fetch_assoc() - fetches a result row as an associative array
+    mysqli_fetch_object() - fetches a result row as an object
+    mysqli_num_rows() - gets the number of rows in a result
+    mysqli_close() - closes a previously opened database connection*/
